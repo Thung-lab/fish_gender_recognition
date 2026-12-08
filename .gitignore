@@ -1,0 +1,105 @@
+# Ignore model weights
+*.pth
+*.pt
+*.ckpt
+*.weights
+
+# Ignore pnd
+*.pnd
+
+# Ignore images
+*.jpg
+*.jpeg
+*.png
+*.JPG
+*.JPEG
+*.PNG
+
+# Ignore folders
+weights/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# logs
+*.log
+
+# archives
+*.zip
+*.tar
+*.gz
+
+# do not upload backup folder
+models_bak/
+
+# additional model weight formats
+*.onnx
+*.bin
+*.safetensors
+models/**/weights/
+models/**/checkpoints/
+
+# Dataset content (do not upload)
+models/Erasedraw/erasedraw-data/datasets/
+# multi-part / split archives (often dataset shards)
+*.tar.[0-9]
+
+# backup files / folders (kept locally, not published)
+*_bak*
+*_bak/
+
+# paper full text (do not upload)
+*.pdf
+
+# README figures
+!assets/
+!assets/*.jpg
+!assets/*.png
+
+# experiment outputs (kept locally)
+log/
+runs/
+results/
+
+# dataset images are not public (available from the corresponding author)
+dataset/
+
+# third-party repos not used by FishProtoNet (kept locally)
+models/tasn-master/
+models/segment-anything-main/
+models/FastSAM/
+models/MAE/
+models/NTS_Net_master/
+models/CBAM_Pytorch/
+models/Erasedraw/
+models/gpu_test/
+models/Unet/
+models/semantic-segmentation-pytorch/
+
+# temp / stray files
+tmp*
+=*
+
+# outputs inside model folders
+models/**/results/
+models/**/runs/
+models/ProtoTree/log/
+
+# intermediate experiment scripts (kept locally)
+/main_tree_fish_kfold_revised.py
+/main_tree_fish_sam.py
+/main_tree_fish.py
+/main_full.py
+/main_full_kfold_base.py
+/main_full_kfold_old.py
+/main_full_kfold_trail.py
+/main_full_kfold_supcon.py
+/main_NTS.py
+/main_partial.py
+/main_test_with_segment_fish.py
+/gender_recognition_classifier.py
+/segment_fish.py
+/main_tree_fish_kfold_standard.py
+/predict/
