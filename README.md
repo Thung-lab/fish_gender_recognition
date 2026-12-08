@@ -12,6 +12,8 @@ Department of Biological and Agricultural Engineering, **University of Californi
 
 [**Paper**](https://doi.org/10.1016/j.compag.2026.111884) | [**DOI: 10.1016/j.compag.2026.111884**](https://doi.org/10.1016/j.compag.2026.111884) | **Open Access (CC BY 4.0)**
 
+**Official PyTorch implementation** of the paper · Official repository: [Thung-lab/fish_gender_recognition](https://github.com/Thung-lab/fish_gender_recognition)
+
 </div>
 
 ---
