@@ -10,9 +10,9 @@ Department of Biological and Agricultural Engineering, **University of Californi
 
 📄 *Computers and Electronics in Agriculture*, Vol. 250, 111884 (2026)
 
-[📄 **Paper**](https://doi.org/10.1016/j.compag.2026.111884) | [💻 **Code**](https://github.com/Thung-lab/fish_gender_recognition) | [📦 **Data**](https://drive.google.com/drive/folders/1urm4-Un4XxZrQJznLFVwb6aoLGEXlMXP) | [🌐 **Project**](https://fccl.ucdavis.edu/)
+[📄 **Paper**](https://doi.org/10.1016/j.compag.2026.111884) | [💻 **Code**](https://github.com/Thung-lab/fish_gender_recognition) | [📦 **Data**](https://drive.google.com/drive/folders/1urm4-Un4XxZrQJznLFVwb6aoLGEXlMXP)
 
-<sub>DOI: [10.1016/j.compag.2026.111884](https://doi.org/10.1016/j.compag.2026.111884) · Open Access (CC BY 4.0)</sub>
+<sub>DOI: [10.1016/j.compag.2026.111884](https://doi.org/10.1016/j.compag.2026.111884) · Paper: Open Access (CC BY 4.0) · Dataset: CC BY-NC 4.0 (non-commercial use only)</sub>
 
 **Official PyTorch implementation** of the paper · Official repository: [Thung-lab/fish_gender_recognition](https://github.com/Thung-lab/fish_gender_recognition)
 
