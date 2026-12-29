@@ -31,7 +31,8 @@ Department of Biological and Agricultural Engineering, **University of Californi
 - **Zero-shot fish ROIs**: Grounding DINO and SAM2 segment the fish without species-specific labels, reducing background bias.
 - **Interpretable by design**: a prototype decision tree explains every prediction, using a classifier head of only 8 parameters.
 - **Full life-cycle evaluation**: reaches **81.16% accuracy / 79.43% F1** post-spawning and **74.40% / 74.27%** in early spawning.
-- **Systematic augmentation**: combining rotation, flip, random crop and random erasing lifts Session 3 accuracy from 71.01% to 81.82%.
+- **Systematic augmentation**: rotation, flip, random crop and random erasing are compared on Session 3 (paper, Table 2).
+- **Open data**: the full FCCL delta smelt sex dataset (1601 images and the train / val / test splits) is available for download (see [Data Preparation](#-data-preparation)).
 
 ## 📖 Abstract
 
@@ -118,13 +119,28 @@ pip install "sam-2 @ git+https://github.com/facebookresearch/segment-anything-2@
 
 ## 📦 Data Preparation
 
-The FCCL delta smelt sex dataset was collected at the Fish Conservation and Culture Laboratory (FCCL), UC Davis. It is **not publicly available**, but it can be requested from the corresponding author.
+The FCCL delta smelt sex dataset was collected at the Fish Conservation and Culture Laboratory (FCCL), UC Davis. It is released under CC BY-NC 4.0 (non-commercial use only).
 
-| Session | Life stage | Female | Male | Total |
-| :---: | :--- | :---: | :---: | :---: |
-| 1 | Subadult (pre-spawning) | 143 | 203 | 346 |
-| 2 | Early spawning | 292 | 333 | 625 |
-| 3 | Late / post-spawning | 300 | 332 | 632 |
+**Download:** [`FCCL_DeltaSmelt_Sex.zip`](https://drive.google.com/drive/folders/1urm4-Un4XxZrQJznLFVwb6aoLGEXlMXP) on Google Drive (212 MB, SHA-256 `0912825fb8e82726a5ac691588bea9bd051049ad068807f88a8611f0e0ecf100`)
+
+The zip contains:
+- 1601 images (the 1603 collected, minus one photo that was filed under both sexes; see the README inside the zip)
+- the exact train / val / test split files used in the paper
+- a `README.md` with the dataset description, split statistics and license (CC BY-NC 4.0)
+
+The ROI masks (`data/txt_path_full/data_full.json`) are provided in this repository.
+
+> **Note.** The split script left out 6 images, so the paper experiments use 1597 of the 1603 images: 1277 train/val and 320 test. One photo (`DS-3012`, fish W23) was filed under both Female and Male in the original data. Both copies are removed from the public release, which therefore has 1601 images.
+
+Unzip it in the repository root, move the images into place and copy the released split files over the ones in `data/` (the released splits leave out the removed `DS-3012` photo):
+
+```bash
+unzip FCCL_DeltaSmelt_Sex.zip
+R=FCCL_DeltaSmelt_Sex_v1_nomask
+mv $R/dataset ./dataset   # -> dataset/Fish_Delta_Smelt/<year>_<Sex>_Session_<k>/*.JPG
+cp $R/splits/txt_path_full/*.txt data/txt_path_full/
+for k in 1 2 3; do cp $R/splits/txt_path_phase$k/*.txt data/data_path/txt_path_phase$k/; done
+```
 
 <p align="center">
   <img src="assets/session_samples.jpg" width="95%" alt="Delta smelt samples across sessions">
