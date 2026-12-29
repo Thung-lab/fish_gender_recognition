@@ -12,7 +12,7 @@ Department of Biological and Agricultural Engineering, **University of Californi
 
 [📄 **Paper**](https://doi.org/10.1016/j.compag.2026.111884) | [💻 **Code**](https://github.com/Thung-lab/fish_gender_recognition) | [📦 **Data**](https://drive.google.com/drive/folders/1urm4-Un4XxZrQJznLFVwb6aoLGEXlMXP)
 
-<sub>DOI: [10.1016/j.compag.2026.111884](https://doi.org/10.1016/j.compag.2026.111884) · Paper: Open Access (CC BY 4.0) · Dataset: CC BY-NC 4.0 (non-commercial use only)</sub>
+<sub>DOI: [10.1016/j.compag.2026.111884](https://doi.org/10.1016/j.compag.2026.111884) · Code & dataset: CC BY-NC 4.0 (non-commercial use only) · Paper: Open Access (CC BY 4.0)</sub>
 
 **Official PyTorch implementation** of the paper · Official repository: [Thung-lab/fish_gender_recognition](https://github.com/Thung-lab/fish_gender_recognition)
 
@@ -254,5 +254,14 @@ If you find this work useful, please cite:
   doi     = {10.1016/j.compag.2026.111884}
 }
 ```
+
+## ⚖️ License
+
+This project is for **non-commercial use only**.
+
+- **Code:** [CC BY-NC 4.0](LICENSE). Third-party code under `models/ProtoTree/` (MIT), `models/SupContrast/` (BSD-2-Clause), `models/lang-segment-anything/` and `torch-cam/` (Apache-2.0) keeps its own license.
+- **Dataset:** CC BY-NC 4.0 (see [Data Preparation](#-data-preparation)).
+
+For commercial use, please contact the authors.
 
 <p align="center"><sub>Figures are reproduced from the open-access article (CC BY 4.0). © 2026 The Authors.</sub></p>
